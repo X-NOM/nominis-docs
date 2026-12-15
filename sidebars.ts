@@ -92,7 +92,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'link',
           label: 'Platform User Guide',
-          href: 'https://user-guide.nominis.io',
+          href: 'https://guide.nominis.io',
         },
       ],
     },

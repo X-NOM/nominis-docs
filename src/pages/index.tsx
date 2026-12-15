@@ -23,7 +23,7 @@ function HomepageHeader() {
           </Link>
           <Link
             className={clsx('button button--lg', styles.ctaSecondary)}
-            href="https://user-guide.nominis.io"
+            href="https://guide.nominis.io"
             target="_blank"
             rel="noopener noreferrer">
             Platform User Guide
